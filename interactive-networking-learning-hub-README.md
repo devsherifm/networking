@@ -1,427 +1,445 @@
+<div align="center">
+
 # 🌐 Interactive Networking Learning Hub
 
-> A curated collection of **easy-to-use, public networking learning
-> websites** where you can explore concepts visually, interact with
-> simulations, inspect packet flows, and practise networking
-> fundamentals.
->
-> **Focus:** beginner-friendly, browser-accessible learning resources
-> --- not vendor documentation, standards portals, automation
-> frameworks, or advanced engineering toolchains.
-
-[![Networking](https://img.shields.io/badge/Topic-Networking-2563eb?style=for-the-badge)](#)
-[![Learning](https://img.shields.io/badge/Style-Interactive%20Learning-16a34a?style=for-the-badge)](#)
-[![Level](https://img.shields.io/badge/Level-Beginner%20to%20Intermediate-f59e0b?style=for-the-badge)](#)
-
-------------------------------------------------------------------------
-
-## 📚 Contents
-
--   [Interactive networking
-    visualizers](#-1-interactive-networking-visualizers)
--   [Packet and protocol learning](#-2-packet-and-protocol-learning)
--   [Routing and topology
-    visualizers](#-3-routing-and-topology-visualizers)
--   [Beginner-friendly network
-    simulators](#-4-beginner-friendly-network-simulators)
--   [Internet and DNS visual tools](#-5-internet-and-dns-visual-tools)
--   [Visual networking explainers and learning
-    sites](#-6-visual-networking-explainers-and-learning-sites)
--   [Simple network diagram
-    builders](#-7-simple-network-diagram-builders)
--   [Suggested learning path](#-8-suggested-learning-path)
--   [How to contribute](#-contributing)
-
-------------------------------------------------------------------------
-
-## 🧭 1. Interactive networking visualizers
-
-  -----------------------------------------------------------------------------------------------------------------
-                            \# Website                                                        What you can learn
-  ---------------------------- -------------------------------------------------------------- ---------------------
-                             1 [The House of                                                  Interactive protocol
-                               Routing](https://www.thehouseofrouting.com/en/laboratorios/)   labs and visual
-                                                                                              explanations for ARP,
-                                                                                              STP, OSPF, BGP, MPLS,
-                                                                                              L3VPN, Segment
-                                                                                              Routing, DHCP, DNS
-                                                                                              and TLS.
-
-                             2 [NetOcta](https://www.netocta.com/)                            Browser-based
-                                                                                              networking tools,
-                                                                                              subnetting, IPv6,
-                                                                                              protocol utilities
-                                                                                              and routing-related
-                                                                                              learning tools.
-
-                             3 [NetsTuts -- Interactive                                       Guided interactive
-                               Labs](https://netstuts.com/interactive-labs)                   exercises covering
-                                                                                              VLAN, STP, DHCP, DNS,
-                                                                                              OSPF, LACP, ACL,
-                                                                                              IPv6, VPN and
-                                                                                              troubleshooting.
-
-                             4 [OS Visualized](https://os-visualized.vercel.app/)             Visual, interactive
-                                                                                              explanations of
-                                                                                              operating-system
-                                                                                              concepts. Useful as a
-                                                                                              companion resource
-                                                                                              for understanding the
-                                                                                              systems beneath
-                                                                                              networking.
-
-                             5 [Practical Networking](https://www.practicalnetworking.net/)   Clear diagrams and
-                                                                                              visual explanations
-                                                                                              of subnetting,
-                                                                                              routing, switching,
-                                                                                              VLANs, NAT and packet
-                                                                                              forwarding.
-  -----------------------------------------------------------------------------------------------------------------
-
-## 📦 2. Packet and protocol learning
-
-  ----------------------------------------------------------------------------------------------------------
-                            \# Website                                                 What you can learn
-  ---------------------------- ------------------------------------------------------- ---------------------
-                             6 [Protocol Explorer](https://protocolexplorer.org/)      Visual protocol
-                                                                                       lessons and
-                                                                                       packet/sequence
-                                                                                       explanations. Check
-                                                                                       which modules are
-                                                                                       freely available.
-
-                             7 [ByteLens](https://bytelens.dev/)                       Explore packet
-                                                                                       headers and
-                                                                                       byte-level fields
-                                                                                       such as Ethernet,
-                                                                                       IPv4, IPv6, TCP, UDP
-                                                                                       and DNS.
-
-                             8 [Protocols by                                           Interactive packet
-                               Danish](https://protocols-by-danish.vercel.app/tools)   playground for
-                                                                                       editing fields and
-                                                                                       understanding
-                                                                                       Ethernet, IPv4 and
-                                                                                       TCP representations.
-
-                             9 [NetLab -- Packet Path                                  Explore packet
-                               Visualizer](https://netlab.hlukh.ch/?lang=en)           journeys and concepts
-                                                                                       including DNS, ARP,
-                                                                                       TCP handshakes, TLS
-                                                                                       and longest-prefix
-                                                                                       matching.
-
-                            10 [CloudShark](https://www.cloudshark.org/)               Browser-based
-                                                                                       packet-capture
-                                                                                       viewing and analysis.
-                                                                                       Some features or
-                                                                                       usage may require an
-                                                                                       account.
-
-                            11 [Wireshark Sample                                       Download sample
-                               Captures](https://wiki.wireshark.org/SampleCaptures)    packet captures and
-                                                                                       learn by examining
-                                                                                       real network traffic
-                                                                                       with a packet
-                                                                                       analyzer.
-  ----------------------------------------------------------------------------------------------------------
-
-## 🧮 3. Routing and topology visualizers
-
-  --------------------------------------------------------------------------------------------------
-                            \# Website                                         What you can learn
-  ---------------------------- ----------------------------------------------- ---------------------
-                            12 [BGP Sim](https://bgpsim.github.io/)            Build small BGP
-                                                                               networks and explore
-                                                                               routing behaviour,
-                                                                               policies and path
-                                                                               selection
-                                                                               interactively.
-
-                            13 [Topolograph](https://www.topolograph.com/)     Visualize network
-                                                                               topology and paths
-                                                                               from routing
-                                                                               information,
-                                                                               including OSPF and
-                                                                               IS-IS-related data.
-
-                            14 [BGPlay](https://stat.ripe.net/widget/bgplay)   Watch changes in
-                                                                               Internet BGP routing
-                                                                               and understand how
-                                                                               routes propagate over
-                                                                               time.
-
-                            15 [BGP.Tools](https://bgp.tools/)                 Explore autonomous
-                                                                               systems, prefixes,
-                                                                               peers and Internet
-                                                                               routing information
-                                                                               through a visual web
-                                                                               interface.
-
-                            16 [RIPEstat](https://stat.ripe.net/)              Look up IPs and ASNs
-                                                                               and explore routing
-                                                                               information and
-                                                                               related
-                                                                               visualizations.
-
-                            17 [Hurricane Electric BGP                         Explore ASNs, BGP
-                               Toolkit](https://bgp.he.net/)                   peers, prefixes and
-                                                                               IPv6 connectivity.
-                                                                               Primarily an
-                                                                               information explorer
-                                                                               rather than a
-                                                                               simulator.
-  --------------------------------------------------------------------------------------------------
-
-## 🖥️ 4. Beginner-friendly network simulators
-
-These tools let you create a small network and observe how devices
-communicate. They are more hands-on than animated explainers.
-
-  ---------------------------------------------------------------------------------------------------------
-                            \# Website                                                What you can learn
-  ---------------------------- ------------------------------------------------------ ---------------------
-                            18 [Cisco Packet                                          Build simple
-                               Tracer](https://www.netacad.com/cisco-packet-tracer)   networks, connect PCs
-                                                                                      and switches,
-                                                                                      configure routers and
-                                                                                      observe packet
-                                                                                      movement in
-                                                                                      Simulation mode.
-
-                            19 [Filius](https://www.filius.de/)                       Beginner-friendly
-                                                                                      network simulation:
-                                                                                      connect computers,
-                                                                                      switches, routers and
-                                                                                      servers, then
-                                                                                      experiment with
-                                                                                      services.
-
-                            20 [Mininet](https://mininet.org/)                        Create small virtual
-                                                                                      networks for learning
-                                                                                      how hosts, switches
-                                                                                      and controllers
-                                                                                      interact. More
-                                                                                      technical than the
-                                                                                      tools above.
-
-                            21 [CORE Network                                          Build and run
-                               Emulator](https://coreemu.github.io/core/)             interactive network
-                                                                                      scenarios using
-                                                                                      virtual nodes and
-                                                                                      real networking
-                                                                                      software.
-
-                            22 [Kathará](https://www.kathara.org/)                    Create lightweight
-                                                                                      network labs using
-                                                                                      containers and
-                                                                                      experiment with Linux
-                                                                                      networking.
-  ---------------------------------------------------------------------------------------------------------
-
-## 🌍 5. Internet and DNS visual tools
-
-  ---------------------------------------------------------------------------------------------------------
-                            \# Website                                                What you can learn
-  ---------------------------- ------------------------------------------------------ ---------------------
-                            23 [DNSViz](https://dnsviz.net/)                          Visualize DNS
-                                                                                      delegation, DNS
-                                                                                      records and DNSSEC
-                                                                                      relationships for a
-                                                                                      domain.
-
-                            24 [DNS Checker](https://dnschecker.org/)                 See DNS lookup
-                                                                                      results from
-                                                                                      different locations
-                                                                                      around the world.
-
-                            25 [Zonemaster](https://zonemaster.net/)                  Test a domain's DNS
-                                                                                      configuration and
-                                                                                      understand common DNS
-                                                                                      setup problems.
-
-                            26 [Verisign DNSSEC                                       Inspect DNSSEC
-                               Debugger](https://dnssec-debugger.verisignlabs.com/)   validation and
-                                                                                      understand the chain
-                                                                                      of trust.
-
-                            27 [SSL Labs -- SSL Server                                Examine a public
-                               Test](https://www.ssllabs.com/ssltest/)                website's TLS
-                                                                                      configuration and
-                                                                                      certificate
-                                                                                      deployment.
-
-                            28 [WebPageTest](https://www.webpagetest.org/)            Visualize browser
-                                                                                      loading behaviour,
-                                                                                      request waterfalls
-                                                                                      and performance.
-
-                            29 [HTTP Toolkit](https://httptoolkit.com/)               Inspect HTTP requests
-                                                                                      and responses to
-                                                                                      understand how
-                                                                                      applications
-                                                                                      communicate.
-
-                            30 [MXToolbox](https://mxtoolbox.com/)                    Run approachable DNS,
-                                                                                      MX and mail-server
-                                                                                      checks.
-  ---------------------------------------------------------------------------------------------------------
-
-## 🎓 6. Visual networking explainers and learning sites
-
-  -----------------------------------------------------------------------------------------------------
-                            \# Website                                            What you can learn
-  ---------------------------- -------------------------------------------------- ---------------------
-                            31 [PacketLife](https://packetlife.net/)              Networking cheat
-                                                                                  sheets, diagrams and
-                                                                                  concise reference
-                                                                                  material.
-
-                            32 [Cloudflare Learning                               Beginner-friendly
-                               Center](https://www.cloudflare.com/learning/)      explanations of DNS,
-                                                                                  TCP, TLS, CDN, BGP
-                                                                                  and Internet
-                                                                                  concepts.
-
-                            33 [Kurose & Ross Companion                           Networking learning
-                               Website](https://gaia.cs.umass.edu/kurose_ross/)   resources,
-                                                                                  interactive exercises
-                                                                                  and companion
-                                                                                  materials for
-                                                                                  networking
-                                                                                  fundamentals.
-
-                            34 [Jeremy's IT                                       Beginner-friendly
-                               Lab](https://www.youtube.com/@JeremysITLab)        visual lessons for
-                                                                                  networking
-                                                                                  fundamentals and CCNA
-                                                                                  topics.
-
-                            35 [David                                             Practical networking
-                               Bombal](https://www.youtube.com/@davidbombal)      demonstrations and
-                                                                                  approachable
-                                                                                  explanations.
-
-                            36 [Keith                                             Networking lessons,
-                               Barker](https://www.youtube.com/@KeithBarker)      demonstrations and
-                                                                                  troubleshooting
-                                                                                  explanations.
-  -----------------------------------------------------------------------------------------------------
-
-## ✏️ 7. Simple network diagram builders
-
-Use these to draw and explain what you learn. They are visual creation
-tools, not network simulators.
-
-  --------------------------------------------------------------------------------------------------------
-                            \# Website                                               What you can create
-  ---------------------------- ----------------------------------------------------- ---------------------
-                            37 [diagrams.net](https://app.diagrams.net/)             Network topology
-                                                                                     diagrams, VLAN
-                                                                                     layouts and
-                                                                                     architecture
-                                                                                     drawings.
-
-                            38 [Excalidraw](https://excalidraw.com/)                 Simple hand-drawn
-                                                                                     network diagrams and
-                                                                                     packet-flow sketches.
-
-                            39 [Mermaid Live Editor](https://mermaid.live/)          Flowcharts, sequence
-                                                                                     diagrams and network
-                                                                                     communication flows.
-
-                            40 [Graphviz                                             Generate
-                               Online](https://dreampuf.github.io/GraphvizOnline/)   topology-style
-                                                                                     diagrams from simple
-                                                                                     graph descriptions.
-  --------------------------------------------------------------------------------------------------------
-
-------------------------------------------------------------------------
-
-## 🪜 8. Suggested learning path
-
-A practical order for someone starting networking:
-
-1.  **Understand the basics:** Practical Networking, Cloudflare Learning
-    Center and PacketLife.
-2.  **Explore protocols:** The House of Routing, Protocol Explorer,
-    ByteLens and Protocols by Danish.
-3.  **Follow packet journeys:** NetLab, CloudShark and Wireshark sample
-    captures.
-4.  **Learn switching and routing:** NetsTuts, Cisco Packet Tracer and
-    BGP Sim.
-5.  **Explore Internet routing:** BGPlay, BGP.Tools, RIPEstat and the HE
-    BGP Toolkit.
-6.  **Understand DNS and TLS:** DNSViz, DNS Checker and SSL Labs.
-7.  **Draw what you learn:** diagrams.net, Excalidraw and Mermaid Live
-    Editor.
-
-------------------------------------------------------------------------
-
-## 🗂️ 8. Additional names from the original discovery list
-
-The following names were included in the original collection and are retained here so they are not lost. I could not confidently verify a canonical public URL for each exact name during this review, so I have **not guessed or fabricated links**. If you have the original URLs, please open an issue or submit a pull request to add them.
-
-| Name from original list | Intended learning topic | Link status |
-|---|---|---|
-| NetFlow Lab | Animated packet and application-protocol flows | URL not independently verified |
-| NetViz Studio | Build topologies and observe packet flows | URL not independently verified |
-| IPNetMaster – Routing Lab | MPLS, Segment Routing, eBGP and convergence | URL not independently verified |
-| NetScope | TCP handshake, DNS, ARP, subnetting and routing | URL not independently verified |
-| NetViz – Network Sandbox | CIDR, DHCP and Linux networking concepts | URL not independently verified |
-| Packetlab | Visual networking foundations and packet journeys | URL not independently verified |
-| RIP / OSPF Routing Simulator | Routing tables, convergence and LSDB concepts | Exact project URL not verified |
-| BGP Visualizer | BGP messages, states and route selection | Exact project URL not verified |
-| AckLab | Networking fundamentals and packet flows | Exact project URL not verified |
-| Packet Secrets | Networking foundations and packet journeys | Exact project URL not verified |
-| Interactive Networking Laboratory | OSI, TCP/IP, ARP, DNS, ICMP and routing | Exact project URL not verified |
-| Visual IT Learning Lab | Internet flow, DHCP, DNS and VPN | Exact project URL not verified |
-| NetworkSim | Build network topologies and inspect traffic paths | Exact project URL not verified |
-
-## ⚠️ Notes about this collection
-
--   This repository focuses on **public learning websites and
-    approachable visual tools**.
--   Some sites are interactive simulators; others provide diagrams,
-    visual explainers, browser-based inspection or guided exercises.
--   A few tools may require registration, a local installation, a sample
-    file or a free account.
--   Internet routing explorers display real-world data; they do not let
-    you safely change the public Internet.
--   Simulated packet animations are educational models, not necessarily
-    real packet captures.
--   Availability, free access and features can change. Please report
-    broken links or changed access requirements.
--   The list intentionally excludes vendor documentation portals,
-    protocol standards repositories, automation libraries and advanced
-    engineering frameworks.
-
-------------------------------------------------------------------------
+### Learn networking by watching packets move.
+
+A hand-picked collection of **public, beginner-friendly websites** that make networking easier to understand through animations, visual explanations, interactive labs, packet journeys and simple simulations.
+
+[![Interactive Learning](https://img.shields.io/badge/Learning-Interactive-2563eb?style=for-the-badge)](#)
+[![Beginner Friendly](https://img.shields.io/badge/Level-Beginner--Friendly-16a34a?style=for-the-badge)](#)
+[![Web Based](https://img.shields.io/badge/Access-Browser--Based-7c3aed?style=for-the-badge)](#)
+
+**Explore • Experiment • Visualize • Understand**
+
+</div>
+
+---
+
+## 📌 About this collection
+
+Networking can be difficult when it is taught only through text and static diagrams. These resources help you **see how networking works**.
+
+You can use them to explore:
+
+- 📦 How packets travel between devices.
+- 🤝 How TCP handshakes work.
+- 🌐 How DNS resolves domain names.
+- 🔎 How ARP discovers MAC addresses.
+- 🧮 How IP addressing and subnetting work.
+- 🔀 How routers choose paths.
+- 🧭 How routing protocols exchange information.
+- 🔐 How TLS and HTTPS connections work.
+- 🖥️ How small networks behave in simulations.
+
+> **Selection rule:** This repository focuses on approachable learning websites and visual tools. It intentionally avoids standards bodies, vendor documentation libraries, programming frameworks, automation libraries and advanced infrastructure platforms.
+
+---
+
+## 🧩 1. Interactive networking visualizers
+
+### 1. [The House of Routing](https://www.thehouseofrouting.com/en/laboratorios/)
+
+- Interactive protocol labs and visual explanations.
+- Explore ARP, STP, OSPF, BGP, MPLS, L3VPN, Segment Routing, DHCP, DNS and TLS.
+- Useful for understanding how network protocols behave step by step.
+
+### 2. [NetFlow Lab](https://netflow-lab.vercel.app/)
+
+- Animated explanations of common networking protocols.
+- Explore ARP, TCP, UDP, DNS, DHCP, HTTP, TLS, ICMP and more.
+- Helpful for following the flow of network communication.
+
+### 3. [NetViz Studio](https://netviz.piyussh.dev/)
+
+- Interactive browser-based network protocol visualizer.
+- Build topologies, configure devices, break links and observe packet flows.
+- Includes TCP, UDP, ARP, ICMP, DHCP, DNS, CIDR and guided labs.
+
+### 4. [IPNetMaster – Routing Lab](https://www.google.com/search?q=%22IPNetMaster%22+%22Routing+Lab%22)
+
+- Original collection entry for routing visualizations.
+- Intended topics: MPLS, Segment Routing, eBGP and network convergence.
+- **Link note:** Search link provided because a canonical website URL could not be confirmed.
+
+### 5. [Protocol Explorer](https://protocolexplorer.org/)
+
+- Visual protocol lessons and packet/sequence explanations.
+- Explore protocol behaviour and individual communication steps.
+- Check the website for current free and paid module availability.
+
+### 6. [NetScope – Computer Networking Visualizer](https://mehergautam.github.io/NetScope/index.html)
+
+- Interactive animations for TCP handshake, DNS, ARP and packet switching.
+- Explore subnetting, OSI layers and routing algorithms.
+- A visual starting point for networking fundamentals.
+
+### 7. [NetViz – Network Sandbox](https://www.google.com/search?q=%22NetViz%22+%22Network+Sandbox%22+networking)
+
+- Original collection entry for a network sandbox.
+- Intended topics: CIDR, DHCP and Linux networking concepts.
+- **Link note:** Search link provided because the exact original website could not be confirmed.
+
+### 8. [NetOcta](https://www.netocta.com/)
+
+- Browser-based networking tools.
+- Explore subnetting, IPv6 and networking utilities.
+- Useful for quick experiments while learning.
+
+### 9. [NetsTuts – Interactive Labs](https://netstuts.com/interactive-labs)
+
+- Guided networking exercises.
+- Explore VLAN, STP, DHCP, DNS, OSPF, LACP, ACL, IPv6 and VPN concepts.
+- Useful for practising concepts after learning the basics.
+
+### 10. [OS Visualized](https://os-visualized.vercel.app/)
+
+- Interactive visual explanations of operating-system concepts.
+- A useful companion for understanding processes, memory and system concepts behind networked applications.
+
+---
+
+## 📦 2. Packet and protocol visual learning
+
+### 11. [ByteLens](https://bytelens.dev/)
+
+- Inspect packet headers and individual fields.
+- Explore Ethernet, IPv4, IPv6, TCP, UDP and DNS.
+- Understand how protocol information is represented in bytes.
+
+### 12. [Protocols by Danish](https://protocols-by-danish.vercel.app/tools)
+
+- Interactive packet playground.
+- Edit packet fields and inspect Ethernet, IPv4 and TCP representations.
+- Helpful for connecting protocol theory with packet structure.
+
+### 13. [NetLab – Packet Path Visualizer](https://netlab.hlukh.ch/?lang=en)
+
+- Follow packet journeys through a network.
+- Explore DNS, ARP, TCP handshakes, TLS and longest-prefix matching.
+- Learn how a packet moves from source to destination.
+
+### 14. [Packetlab – Visual Network Simulator](https://www.packetlab.io/)
+
+- Visual explanations of networking from physical signals to routing.
+- Inspect packet journeys and learn networking concepts interactively.
+- Includes beginner-friendly topics and more advanced previews.
+
+### 15. [Interactive Networking Laboratory](https://github.com/domenicocapano/interactive-networking-laboratory)
+
+- Browser-based educational simulations and visual explanations.
+- Covers OSI, TCP/IP, encapsulation, ARP, DNS, TCP, HTTP, ICMP, traceroute and routing.
+- Download the project and open its HTML simulator in a browser; it can work offline.
+
+### 16. [CloudShark](https://www.cloudshark.org/)
+
+- Browser-based packet-capture viewing and analysis.
+- Useful for exploring real packet captures rather than only animated examples.
+- Some features may require an account.
+
+---
+
+## 🧭 3. Routing and topology visualizers
+
+### 17. [BGP Sim](https://bgpsim.github.io/)
+
+- Build small BGP networks and experiment with routing behaviour.
+- Explore policies, path selection and route propagation.
+- Useful for learning the basic ideas behind BGP.
+
+### 18. [Topolograph](https://www.topolograph.com/)
+
+- Visualize network topology from routing information.
+- Explore paths and topology relationships.
+- Useful when learning link-state routing concepts.
+
+### 19. [BGPlay](https://stat.ripe.net/widget/bgplay)
+
+- Watch Internet BGP routing changes over time.
+- Visualize how routes are announced and propagated.
+- A visual way to explore real-world Internet routing events.
+
+### 20. [BGP Visualizer](https://www.google.com/search?q=interactive+BGP+visualizer+web+tool)
+
+- Original collection entry for a BGP visualization resource.
+- Intended topics: BGP states, UPDATE messages, timers and route selection.
+- **Link note:** Search link provided because the exact original project URL could not be confirmed.
+
+### 21. [RIP / OSPF Routing Simulator](https://www.google.com/search?q=interactive+RIP+OSPF+routing+simulator)
+
+- Find visual routing algorithm demonstrations.
+- Intended topics: routing tables, convergence, shortest paths and LSDB concepts.
+- **Link note:** Search link provided because the exact original project URL could not be confirmed.
+
+### 22. [NetworkSim – Online Network Simulator](https://networksim.app/)
+
+- Browser-based network topology simulator.
+- Build a topology and experiment with traffic paths.
+- Includes guided learning topics such as VLANs, routing and troubleshooting.
+
+---
+
+## 🌍 4. DNS, web requests and secure connections
+
+### 23. [DNSViz](https://dnsviz.net/)
+
+- Visualize DNS delegation and DNSSEC relationships.
+- Explore how DNS records connect across the DNS hierarchy.
+- Useful for understanding DNS resolution and validation.
+
+### 24. [DNS Checker](https://dnschecker.org/)
+
+- Check DNS lookup results from different locations.
+- Compare how domain records appear around the world.
+- Helpful for understanding DNS propagation.
+
+### 25. [Zonemaster](https://zonemaster.net/)
+
+- Test a domain's DNS configuration.
+- Learn about delegation, records and common DNS problems.
+- Results help explain how a DNS zone is configured.
+
+### 26. [Verisign DNSSEC Debugger](https://dnssec-debugger.verisignlabs.com/)
+
+- Inspect DNSSEC validation.
+- Understand signatures and the chain of trust.
+- Useful when learning secure DNS.
+
+### 27. [SSL Labs – SSL Server Test](https://www.ssllabs.com/ssltest/)
+
+- Examine a public website's TLS configuration.
+- Inspect certificates and connection security settings.
+- Useful for understanding HTTPS deployment.
+
+### 28. [WebPageTest](https://www.webpagetest.org/)
+
+- Visualize browser loading behaviour.
+- Inspect request waterfalls and page performance.
+- See how browsers fetch website resources.
+
+### 29. [HTTP Toolkit](https://httptoolkit.com/)
+
+- Inspect HTTP requests and responses.
+- Understand how applications communicate with web servers.
+- Useful for learning request and response flows.
+
+### 30. [MXToolbox](https://mxtoolbox.com/)
+
+- Run approachable DNS, MX and mail-server checks.
+- Explore common email and domain troubleshooting results.
+
+---
+
+## 🎓 5. Beginner-friendly networking explainers
+
+### 31. [Practical Networking](https://www.practicalnetworking.net/)
+
+- Clear diagrams and visual explanations.
+- Learn subnetting, routing, switching, VLANs, NAT and packet forwarding.
+- Excellent for building strong networking fundamentals.
+
+### 32. [PacketLife](https://packetlife.net/)
+
+- Networking diagrams and cheat sheets.
+- Useful for revising common networking concepts.
+- A visual reference for students and network learners.
+
+### 33. [Cloudflare Learning Center](https://www.cloudflare.com/learning/)
+
+- Beginner-friendly explanations of DNS, TCP, TLS, CDN and BGP.
+- Learn how common Internet technologies work.
+- Good reading companion for the interactive resources above.
+
+### 34. [Kurose & Ross Companion Website](https://gaia.cs.umass.edu/kurose_ross/)
+
+- Networking learning resources and interactive exercises.
+- Covers networking fundamentals and core Internet concepts.
+- Useful alongside visual protocol demonstrations.
+
+### 35. [Jeremy's IT Lab](https://www.youtube.com/@JeremysITLab)
+
+- Beginner-friendly networking lessons.
+- Visual explanations of networking fundamentals and CCNA concepts.
+- Useful for learning topics in a structured order.
+
+### 36. [David Bombal](https://www.youtube.com/@davidbombal)
+
+- Practical networking demonstrations.
+- Explore networking concepts through examples and lab walkthroughs.
+
+### 37. [Keith Barker](https://www.youtube.com/@KeithBarker)
+
+- Networking lessons and troubleshooting demonstrations.
+- Useful for reinforcing concepts with visual explanations.
+
+---
+
+## 🧪 6. Simple hands-on network learning
+
+These resources involve more than watching animations. They let learners create small networks and experiment.
+
+### 38. [Cisco Packet Tracer](https://www.netacad.com/cisco-packet-tracer)
+
+- Build small networks and connect PCs, switches and routers.
+- Configure basic addressing and routing.
+- Use Simulation mode to observe packet movement.
+
+### 39. [Filius](https://www.filius.de/)
+
+- Beginner-friendly network simulation.
+- Connect computers, switches, routers and servers.
+- Experiment with basic network services and communication.
+
+---
+
+## ✏️ 7. Visual diagram tools
+
+These are useful for drawing what you learn. They are diagramming tools, not packet simulators.
+
+### 40. [diagrams.net](https://app.diagrams.net/)
+
+- Draw network topologies and simple architecture diagrams.
+- Create router, switch, server and connection diagrams.
+
+### 41. [Excalidraw](https://excalidraw.com/)
+
+- Create simple hand-drawn network diagrams.
+- Sketch packet flows and explain concepts visually.
+
+### 42. [Mermaid Live Editor](https://mermaid.live/)
+
+- Create flowcharts and sequence diagrams.
+- Visualize DNS queries, TCP handshakes and packet journeys.
+
+---
+
+## 🗂️ 8. More names retained from the original discovery list
+
+The following names were also present in the original collection. Search links are provided where an exact canonical destination was not established. If you know the original URL, please suggest an edit.
+
+### 43. NetScope – Original entry
+
+[Search for the original NetScope interactive learning site](https://www.google.com/search?q=%22NetScope%22+interactive+networking+learning)
+
+The original description mentioned TCP handshake, DNS, ARP, packet switching, congestion control, subnetting and routing algorithms. The separately listed [NetScope Computer Networking Visualizer](https://mehergautam.github.io/NetScope/index.html) is a verified visual learning resource.
+
+### 44. Packet Secrets
+
+[Search for Packet Secrets networking visualizer](https://www.google.com/search?q=%22Packet+Secrets%22+networking+visualizer)
+
+Original description: networking foundations and packet journeys.
+
+### 45. Visual IT Learning Lab
+
+[Search for Visual IT Learning Lab networking](https://www.google.com/search?q=%22Visual+IT+Learning+Lab%22+networking)
+
+Original description: Internet flow, DHCP, DNS and VPN.
+
+### 46. NetworkSim – Original entry
+
+[Search for the original NetworkSim visualizer](https://www.google.com/search?q=%22NetworkSim%22+interactive+network+topology+visualizer)
+
+Original description: build network topologies and inspect traffic paths. A separately identified browser-based simulator is linked in section 3.
+
+### 47. AckLab – Interactive Networking Fundamentals
+
+[Open AckLab](https://acklab.vercel.app/)
+
+- Beginner-friendly guided networking path.
+- Interactive labs for binary conversion, subnetting, routing, TCP sockets, DNS flow, OSI layers and ARP broadcasts.
+- Learn by triggering protocol flows and watching packets travel.
+
+---
+
+## 🪜 Suggested learning path
+
+Follow this order if you are new to networking.
+
+### Step 1 — Understand the fundamentals
+
+Start with:
+
+- [Practical Networking](https://www.practicalnetworking.net/)
+- [The House of Routing](https://www.thehouseofrouting.com/en/laboratorios/)
+- [NetScope Visualizer](https://mehergautam.github.io/NetScope/index.html)
+
+Learn: OSI model, TCP/IP, Ethernet, MAC addresses, IP addressing and subnetting.
+
+### Step 2 — Understand how packets travel
+
+Explore:
+
+- [NetViz Studio](https://netviz.piyussh.dev/)
+- [NetLab](https://netlab.hlukh.ch/?lang=en)
+- [Packetlab](https://www.packetlab.io/)
+
+Learn: ARP, switching, routing, TCP handshake and packet forwarding.
+
+### Step 3 — Understand application protocols
+
+Explore:
+
+- [NetFlow Lab](https://netflow-lab.vercel.app/)
+- [Protocol Explorer](https://protocolexplorer.org/)
+- [Protocols by Danish](https://protocols-by-danish.vercel.app/tools)
+
+Learn: DNS, DHCP, HTTP, HTTPS, TLS, TCP and UDP.
+
+### Step 4 — Understand routing
+
+Explore:
+
+- [BGP Sim](https://bgpsim.github.io/)
+- [Topolograph](https://www.topolograph.com/)
+- [BGPlay](https://stat.ripe.net/widget/bgplay)
+
+Learn: routing tables, shortest paths, BGP and route propagation.
+
+### Step 5 — Practise with small networks
+
+Explore:
+
+- [Cisco Packet Tracer](https://www.netacad.com/cisco-packet-tracer)
+- [Filius](https://www.filius.de/)
+
+Learn: connecting devices, IP configuration, switching and basic routing.
+
+---
+
+## ⚠️ A few things to know
+
+- A visualizer is not always a real network emulator.
+- Some websites show educational simulations; others inspect real network data.
+- Some resources may require an account, local download or sample capture.
+- Availability, features and free access can change.
+- Search links are deliberately marked where the exact original website URL could not be confirmed. They are not claims that a particular result is the original project.
+- Never enter private network credentials, internal IP plans or sensitive packet captures into an unfamiliar public website.
+
+---
 
 ## 🤝 Contributing
 
-Found another beginner-friendly website that teaches networking
-visually?
+Know another public website that teaches networking through animations, interactive diagrams, packet journeys or beginner-friendly simulations?
 
-Please open an issue or submit a pull request.
+Contributions are welcome!
 
-A useful contribution should include:
+Please include:
 
--   Website name and working URL.
--   What networking topic it teaches.
--   What users can interact with or visualize.
--   Whether it is free and browser-based (if known).
+1. Website name and direct URL.
+2. Networking topics covered.
+3. What learners can interact with or visualize.
+4. Whether it is free and works in a browser, if known.
 
-**Inclusion criteria:** The resource should be publicly accessible and
-useful for learning networking through visual explanations, interactive
-exercises, simulations, packet exploration or simple hands-on labs.
+**Please do not submit** vendor documentation portals, standards-only websites, advanced automation libraries or tools that are unrelated to visual networking education.
 
-------------------------------------------------------------------------
+---
 
-## ⭐ Support the project
+<div align="center">
 
-If this collection helps you learn networking, consider giving the
-repository a ⭐ star and sharing it with other networking learners.
+### ⭐ Learn networking visually. Understand every packet.
 
-**Learn networking visually. Understand every packet. One concept at a
-time.**
+If this collection helps you, consider starring ⭐ the repository and sharing it with other networking learners.
+
+**One concept at a time. One packet at a time.**
+
+</div>
